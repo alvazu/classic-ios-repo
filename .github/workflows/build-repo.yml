@@ -9,6 +9,7 @@ on:
       - 'index.html'
       - 'CydiaIcon.png'
       - 'scripts/build-repo.sh'
+      - '.github/workflows/build-repo.yml'
   workflow_dispatch:
 
 permissions:
