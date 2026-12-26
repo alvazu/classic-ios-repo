@@ -6,16 +6,16 @@ Codename: ios
 Architectures: iphoneos-arm
 Components: main
 Description: Open-source iOS 5.1.1 Cydia repository and legacy tweak directory by alvazu
-Date: Sat, 26 Dec 2026 17:53:54 +0000
+Date: Sat, 26 Dec 2026 18:25:43 +0000
 MD5Sum:
  ce12f1dbff0f0e80a0cc213a48701537             4616 Packages
- f6ff274132e13691866bbe5acca9fc2d             1774 Packages.gz
+ 8c97aa8a04b04f4ff2d61bdb1dd15424             1774 Packages.gz
  32f6bcc31b9ab634cae78ac12eb7c426             1966 Packages.bz2
 SHA1:
  47fac51d5c5ffa665fab9c66f8273f1d2e45f567             4616 Packages
- 63abccc958dd2862e948c973650dadf16186d45e             1774 Packages.gz
+ 951efe54d183edc1f4341fc504f5febcaad02c74             1774 Packages.gz
  a96416be796318ee8bd3ab0c5e5c89b7af0a8293             1966 Packages.bz2
 SHA256:
  2ec944bb2cc729c50f368217f26c896116287ee0b0f8c0522065a754ceb63520             4616 Packages
- 6d86844e6f626e92f867b68b1615e8a237363640e10edf62c7e49d8aac5e40da             1774 Packages.gz
+ d553d6e8af1f79773d313cffb881c095cf8f4344c2710183ba6ff6b6b0253f1f             1774 Packages.gz
  10efbc0323b4fe4ce049a7f522fccc3e69a9e6c57bd25b827cb72f317a539031             1966 Packages.bz2

@@ -107,6 +107,42 @@ with open("Packages", "w", encoding="utf-8", newline="\n") as f:
     else:
         f.write("")
 
+# Also refresh the package list in index.html between AUTO-PACKAGES markers
+if os.path.exists("index.html"):
+    idx = open("index.html", "r", encoding="utf-8").read()
+    start_tag = "<!-- AUTO-PACKAGES-START -->"
+    end_tag = "<!-- AUTO-PACKAGES-END -->"
+    if start_tag in idx and end_tag in idx:
+        rows = []
+        seen_pkgs = {}
+        for block in out_blocks:
+            fmap = {}
+            for line in block.splitlines():
+                if ":" in line and not line.startswith(" "):
+                    k, v = line.split(":", 1)
+                    fmap[k.strip()] = v.strip()
+            pid = fmap.get("Package", "")
+            if pid:
+                seen_pkgs[pid] = fmap
+        for pid in sorted(seen_pkgs, key=lambda k: seen_pkgs[k].get("Name", k).lower()):
+            fmap = seen_pkgs[pid]
+            pname = html.escape(fmap.get("Name", pid))
+            pver = html.escape(fmap.get("Version", ""))
+            pdesc = html.escape(fmap.get("Description", ""))
+            rows.append(
+                f'    <div class="row">\n'
+                f'      <strong>{pname}</strong> <span class="badge">v{pver}</span><br>\n'
+                f'      <span class="muted">{pdesc}</span><br>\n'
+                f'      <a href="depictions/{html.escape(pid)}.html">查看详情</a>\n'
+                f'    </div>'
+            )
+        rendered = "\n".join(rows) if rows else '    <div class="row muted">暂无软件包。</div>'
+        pre = idx.split(start_tag, 1)[0]
+        post = idx.split(end_tag, 1)[1]
+        new_idx = f"{pre}{start_tag}\n{rendered}\n{end_tag}{post}"
+        with open("index.html", "w", encoding="utf-8", newline="\n") as f:
+            f.write(new_idx)
+
 os.remove("Packages.raw")
 print(f"Indexed {len(out_blocks)} package(s).")
 PY
