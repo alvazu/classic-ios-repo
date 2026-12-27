@@ -3142,6 +3142,28 @@ SHA1: 0baf67f7f2dbe8dfefdff444462bbc4b9b10944c
 SHA256: 6798c1a3a18a7df84f7eafd468d9590bcca4d7c39dbe8c8594068470044b1f2b
 Depiction: https://alvazu.github.io/classic-ios-repo/depictions/org.porkholt.livepapers.html
 
+Author: A3tweaks <A3tweaks@gmail.com>
+Maintainer: BigBoss <bigboss@thebigboss.org>
+Name: Auxo (iOS 5 & 6)
+Package: org.thebigboss.auxo
+Depends: firmware (>= 5.1), mobilesubstrate, preferenceloader, applist
+Section: Tweaks
+Installed-Size: 2127
+Version: 1.4-2
+Architecture: iphoneos-arm
+Description: A fantastic re-imagined multitasking bar!
+Homepage: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=auxoDp
+Sponsor: thebigboss.org <http://thebigboss.org>
+dev: a3tweaks
+Tag: cydia::commercial, purpose::extension
+Icon: file:///Library/PreferenceLoader/Preferences/AuxoIcon@2x.png
+Filename: ./debs/cydiastore_org.thebigboss.auxo_v1.4-2.deb
+Size: 1818854
+MD5sum: 11753f550e6b4cab730a5eb55bbd8dab
+SHA1: 846623888fe869f3930bf63ffb9d200cabf83dbb
+SHA256: a63e4aab3d823fe957337b1b5c3a70fa9e86dd485c9f38e4b75265ce8c1cc4ad
+Depiction: https://alvazu.github.io/classic-ios-repo/depictions/org.thebigboss.auxo.html
+
 Package: preferenceloader
 Name: PreferenceLoader
 Depends: mobilesubstrate
