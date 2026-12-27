@@ -1,12 +1,12 @@
-# iOS 5.1.1 经典插件与官方 Cydia 源清单（实测可用）
+# Legacy iOS 经典插件与官方 Cydia 源清单（实测可用）
 
-本清单汇总了适用于 **iOS 5.1.1（`iphoneos-arm`，如 iPod touch 4 / iPhone 4 / iPad 1）** 的**官方与社区合法 Cydia 源**，以及每款经典免费/开源插件的准确 Package ID 与来源。所有源地址均经过实测验证在线。
+本清单汇总了适用于 **Legacy iOS（`iphoneos-arm` 经典 32 位设备）** 的**官方与社区合法 Cydia 源**，以及每款经典免费/开源插件的准确 Package ID 与来源。所有源地址均经过实测验证在线。
 
 ---
 
-## 一、必做前置：修复 iOS 5.1.1 的 SSL / HTTPS 根证书
+## 一、必做前置：修复 Legacy iOS 的 SSL / HTTPS 根证书
 
-iOS 5.1.1 发布于 2012 年，内置的根证书（如 Let's Encrypt `ISRG Root X1`）已过期或缺失。添加 GitHub Pages 或现代 HTTPS Cydia 源前，请先在设备的 **Safari** 中访问以下 **HTTP** 地址安装新版根证书描述文件：
+老版本 iOS 内置的根证书（如 Let's Encrypt `ISRG Root X1`）已过期或缺失。添加 GitHub Pages 或现代 HTTPS Cydia 源前，请先在设备的 **Safari** 中访问以下 **HTTP** 地址安装新版根证书描述文件：
 
 | 证书源地址 | 说明 |
 | :--- | :--- |
@@ -21,7 +21,7 @@ iOS 5.1.1 发布于 2012 年，内置的根证书（如 Let's Encrypt `ISRG Root
 
 | 源名称 | 源地址 | 定位与核心插件 |
 | :--- | :--- | :--- |
-| **Classic iOS 5 Repo（本源）** | `https://alvazu.github.io/classic-ios-repo/` | 开源（GPL-3.0）iOS 5.1.1 基础包镜像：`AppSync Unified 116.0`、`appinst 2.1.1`、`Apple File Conduit "2" 1.2`、`WinterBoard 0.9.3919` |
+| **Legacy iOS Repo（本源）** | `https://alvazu.github.io/classic-ios-repo/` | Legacy iOS 基础包镜像：`AppSync Unified 116.0`、`appinst 2.1.1`、`Apple File Conduit "2" 1.2`、`WinterBoard 0.9.3919` |
 | **BigBoss（Cydia 默认自带）** | `http://apt.thebigboss.org/repofiles/cydia/` | 绝大多数经典免费插件仍可直接在 BigBoss 安装（见下表） |
 | **Telesphoreo / Saurik（Cydia 默认自带）** | `http://apt.saurik.com/` | `WinterBoard`、`OpenSSH`、`Apple File Conduit "2"`、`Cydia Substrate`、`adv-cmds`、`network-cmds` |
 | **Ryan Petrich Official Repo** | `https://rpetri.ch/repo/` | `Activator` 官方最新测试/正式版本及系统底层库 |
@@ -34,7 +34,7 @@ iOS 5.1.1 发布于 2012 年，内置的根证书（如 Let's Encrypt `ISRG Root
 
 ---
 
-## 三、经典 iOS 5.1.1 免费/开源插件速查表
+## 三、经典 Legacy iOS 免费/开源插件速查表
 
 以下插件均为**官方免费或开源**，可直接在对应官方源中搜索包名（Package ID）安装：
 
@@ -63,9 +63,9 @@ iOS 5.1.1 发布于 2012 年，内置的根证书（如 Let's Encrypt `ISRG Root
 
 ---
 
-## 四、2026 年复活 iOS 5.1.1 常用功能的推荐插件
+## 四、2026 年复活 Legacy iOS 常用功能的推荐插件
 
-除了经典美化与效率插件外，以下免费社区修复插件能让 iOS 5.1.1 在今天依然好用：
+除了经典美化与效率插件外，以下免费社区修复插件能让老版本 iOS 在今天依然好用：
 
 | 插件名称 | 获取源 | 功能说明 |
 | :--- | :--- | :--- |

@@ -2,7 +2,7 @@
 set -euo pipefail
 
 # Rebuild Cydia APT repository metadata (Packages, Packages.gz, Packages.bz2, Release)
-# from all .deb files in ./debs/, generate lightweight iOS 5 WebKit depiction pages,
+# from all .deb files in ./debs/, generate lightweight Legacy iOS WebKit depiction pages,
 # and update the package list in index.html.
 #
 # Uses an in-memory Python ar/tar parser instead of dpkg-scanpackages so legacy iOS
@@ -16,9 +16,9 @@ REPO_ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 cd "$REPO_ROOT"
 
 BASE_URL="${REPO_BASE_URL:-https://alvazu.github.io/classic-ios-repo}"
-ORIGIN="${REPO_ORIGIN:-Classic iOS 5 Repo}"
-LABEL="${REPO_LABEL:-Classic iOS 5}"
-DESCRIPTION="${REPO_DESCRIPTION:-Open-source iOS 5.1.1 Cydia repository and legacy tweak directory by alvazu}"
+ORIGIN="${REPO_ORIGIN:-Legacy iOS Repo}"
+LABEL="${REPO_LABEL:-Legacy iOS Repo}"
+DESCRIPTION="${REPO_DESCRIPTION:-Legacy iOS Cydia repository (iphoneos-arm)}"
 
 for cmd in bzip2 gzip md5sum sha1sum sha256sum python3; do
     if ! command -v "$cmd" >/dev/null 2>&1; then
