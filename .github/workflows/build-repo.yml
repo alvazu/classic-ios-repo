@@ -32,7 +32,7 @@ jobs:
         uses: actions/checkout@v4
 
       - name: Install dpkg-dev & compression tools
-        run: sudo apt-get update && sudo apt-get install -y dpkg-dev bzip2 gzip python3
+        run: sudo apt-get update && sudo apt-get install -y bzip2 gzip python3 zstd
 
       - name: Rebuild Packages, Release, depictions, and index.html
         run: bash scripts/build-repo.sh
