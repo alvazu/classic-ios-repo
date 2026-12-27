@@ -20,10 +20,10 @@
 在 Cydia -> **管理 / 软件源** -> **编辑** -> **添加** 中输入：
 
 ```text
-https://alvazu.github.io/classic-ios-repo/
+http://cydia.notewhat.com/
 ```
 
-或在设备 Safari 中直接访问 `https://alvazu.github.io/classic-ios-repo/`，点击页面中的 **「在 Cydia 中添加本源」** 以及下方的 **经典官方源一键添加按钮**。
+或在设备 Safari 中直接访问 `http://cydia.notewhat.com/`，点击页面中的 **「在 Cydia 中添加本源」** 以及下方的 **经典官方源一键添加按钮**。
 
 ---
 
@@ -46,7 +46,7 @@ https://alvazu.github.io/classic-ios-repo/
 
 ### 方式 A：直接提交 `.deb`（GitHub Actions 全自动重建并部署，已启用）
 1. 将 `.deb` 软件包上传或 `git push` 到 `debs/` 目录（也可顺手在 `depictions/<PackageID>.html` 放自定义介绍页）；
-2. `.github/workflows/build-repo.yml` 会自动触发：运行 `scripts/build-repo.sh` 更新 `Packages`、`Packages.gz`、`Packages.bz2`、`Release`、`depictions/` 与 `index.html`，自动回写提交到 `main`，并通过 `actions/deploy-pages` 立即发布到 https://alvazu.github.io/classic-ios-repo/。
+2. `.github/workflows/build-repo.yml` 会自动触发：运行 `scripts/build-repo.sh` 更新 `Packages`、`Packages.gz`、`Packages.bz2`、`Release`、`depictions/` 与 `index.html`，自动回写提交到 `main`，并通过 `actions/deploy-pages` 立即发布到 http://cydia.notewhat.com/。
 
 ### 方式 B：本地 WSL2 / Linux 手动构建
 ```bash

@@ -21,7 +21,7 @@
 
 | 源名称 | 源地址 | 定位与核心插件 |
 | :--- | :--- | :--- |
-| **Legacy iOS Repo（本源）** | `https://alvazu.github.io/classic-ios-repo/` | Legacy iOS 基础包镜像：`AppSync Unified 116.0`、`appinst 2.1.1`、`Apple File Conduit "2" 1.2`、`WinterBoard 0.9.3919` |
+| **Legacy iOS Repo（本源）** | `http://cydia.notewhat.com/` | Legacy iOS 基础包镜像：`AppSync Unified 116.0`、`appinst 2.1.1`、`Apple File Conduit "2" 1.2`、`WinterBoard 0.9.3919` |
 | **BigBoss（Cydia 默认自带）** | `http://apt.thebigboss.org/repofiles/cydia/` | 绝大多数经典免费插件仍可直接在 BigBoss 安装（见下表） |
 | **Telesphoreo / Saurik（Cydia 默认自带）** | `http://apt.saurik.com/` | `WinterBoard`、`OpenSSH`、`Apple File Conduit "2"`、`Cydia Substrate`、`adv-cmds`、`network-cmds` |
 | **Ryan Petrich Official Repo** | `https://rpetri.ch/repo/` | `Activator` 官方最新测试/正式版本及系统底层库 |

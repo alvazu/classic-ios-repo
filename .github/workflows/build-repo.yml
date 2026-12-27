@@ -8,6 +8,7 @@ on:
       - 'depictions/**'
       - 'index.html'
       - 'CydiaIcon.png'
+      - 'CNAME'
       - 'scripts/build-repo.sh'
       - '.github/workflows/build-repo.yml'
   workflow_dispatch:

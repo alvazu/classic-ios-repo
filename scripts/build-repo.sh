@@ -15,7 +15,7 @@ set -euo pipefail
 REPO_ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 cd "$REPO_ROOT"
 
-BASE_URL="${REPO_BASE_URL:-https://alvazu.github.io/classic-ios-repo}"
+BASE_URL="${REPO_BASE_URL:-http://cydia.notewhat.com}"
 ORIGIN="${REPO_ORIGIN:-Legacy iOS Repo}"
 LABEL="${REPO_LABEL:-Legacy iOS Repo}"
 DESCRIPTION="${REPO_DESCRIPTION:-Legacy iOS Cydia repository (iphoneos-arm)}"
